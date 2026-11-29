@@ -23,4 +23,12 @@ My LeetCode solutions
 |  |
 | ------- |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
