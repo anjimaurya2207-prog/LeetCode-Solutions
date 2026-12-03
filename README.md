@@ -15,6 +15,7 @@ My LeetCode solutions
 ## Array
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Dynamic Programming
@@ -28,6 +29,7 @@ My LeetCode solutions
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -37,6 +39,7 @@ My LeetCode solutions
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Design
 |  |
@@ -73,10 +76,12 @@ My LeetCode solutions
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Topological Sort
 |  |
@@ -86,4 +91,12 @@ My LeetCode solutions
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## String
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+## Sorting
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/anjimaurya2207-prog/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
